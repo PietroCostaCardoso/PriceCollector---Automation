@@ -42,6 +42,14 @@ Muitos e-commerces modernos carregam suas informações e preços de forma assí
 * **Wait Explícito :** O robô aguarda dinamicamente os elementos carregarem na página antes de tentar capturar os dados, evitando erros de sincronismo.
 * **Captura Inteligente:** Localização precisa de títulos, links, frações de valores e centavos dos produtos.
 
+---
+
+### ScreenShots
+ <div align="center">
+  <img src="https://github.com/user-attachments/assets/0d71dac9-7bb2-4c6e-bd82-2334af9d55f7" width="45%" />
+  <img src="https://github.com/user-attachments/assets/7278f5bb-8f27-48b7-a088-a0f077aead7b" width="45%" />
+</div>
+
 ## Como Inicializar ?
 ```text
 1. Clonar o repositório
