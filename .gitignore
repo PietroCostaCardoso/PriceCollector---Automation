@@ -1,0 +1,4 @@
+# aqui vai os arquivos que você não quer que vá para seu repositorio 
+.env
+venv
+__pycache__
